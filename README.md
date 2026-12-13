@@ -15,19 +15,21 @@ I direct and review AI-assisted development on these projects. Try either demo w
 <table>
 <tr>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/fredddnz/home-decision">Home Decision</a></strong> · Property software
-<br>
+<strong><a href="https://github.com/fredddnz/home-decision">Home Decision</a></strong>
 <p>I designed a home buyer’s checklist. When address lookup failed on Cloudflare Workers, I reviewed the fix and regression test.</p>
-<a href="https://nz-home-decision.zhengfucheng0506.chatgpt.site/"><img src="https://raw.githubusercontent.com/fredddnz/home-decision/main/docs/live-demo.jpg" alt="A buyer tests a NZ$1.85m offer against a NZ$2m budget"></a><br><br>
-<a href="https://nz-home-decision.zhengfucheng0506.chatgpt.site/">Try an offer</a> · <a href="https://github.com/fredddnz/home-decision#release-recovery">Read the rollback story</a>
 </td>
 <td width="50%" valign="top">
-<strong><a href="https://github.com/fredddnz/living-paper">Living Paper</a></strong> · Research software
-<br>
-<p>Can a better forecast lose money? I built a trading game where a second reader can rerun the calculation.</p>
-<a href="https://living-paper.zhengfucheng0506.chatgpt.site/app.html#/trader"><img src="https://raw.githubusercontent.com/fredddnz/living-paper/main/site/media/battery-trader.png" alt="Forecast B has a smaller average error but loses ten dollars in the teaching example"></a><br><br>
-<a href="https://living-paper.zhengfucheng0506.chatgpt.site/app.html#/trader">Play a round</a> · <a href="https://github.com/fredddnz/living-paper/blob/main/ACCEPTANCE.md">Check the replay</a>
+<strong><a href="https://github.com/fredddnz/living-paper">Living Paper</a></strong>
+<p>Can a better forecast lose money? I built a battery trading game where readers can rerun the calculation and spot a changed result.</p>
 </td>
+</tr>
+<tr>
+<td width="50%"><a href="https://nz-home-decision.zhengfucheng0506.chatgpt.site/"><img src="https://raw.githubusercontent.com/fredddnz/home-decision/main/docs/live-demo.jpg" alt="A buyer tests a NZ$1.85m offer against a NZ$2m budget"></a></td>
+<td width="50%"><a href="https://living-paper.zhengfucheng0506.chatgpt.site/app.html#/trader"><img src="https://raw.githubusercontent.com/fredddnz/living-paper/main/site/media/battery-trader.png" alt="Forecast B has a smaller average error but loses ten dollars in the teaching example"></a></td>
+</tr>
+<tr>
+<td width="50%"><strong><a href="https://nz-home-decision.zhengfucheng0506.chatgpt.site/">Try an offer</a></strong> · <a href="https://github.com/fredddnz/home-decision#release-recovery">Read the rollback story</a></td>
+<td width="50%"><strong><a href="https://living-paper.zhengfucheng0506.chatgpt.site/app.html#/trader">Play a round</a></strong> · <a href="https://github.com/fredddnz/living-paper/blob/main/ACCEPTANCE.md">Check the replay</a></td>
 </tr>
 </table>
 
